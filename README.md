@@ -1,14 +1,20 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Alex Rivera: Systems engineer. I build storage engines and the tools around them. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Jayesh Khandelwal: Systems engineer. I build storage engines and the tools around them. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if i was not in VIT?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Alex Rivera</b> · Systems engineer. I build storage engines and the tools around them.</p>
-<p align="center"><a href="https://example.com/"><img src="./assets/links/website.svg" alt="example.com" height="28"></a> <a href="mailto:alex@example.com"><img src="./assets/links/email.svg" alt="alex@example.com" height="28"></a></p>
+<p align="center"><b>Jayesh Khandelwal</b> · Systems engineer. I build storage engines and the tools around them.</p>
+<p align="center"><a href="https://jayeshkdev.onrender.com/"><img src="./assets/links/website.svg" alt="jayeshkdev.onrender.com" height="28"></a> <a href="mailto:jayeshkwal2209@gmail.com"><img src="./assets/links/email.svg" alt="jayeshkwal2209@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/jayesh-khandelwal-vit"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.instagram.com/jayeshhh_k"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://discord.com/users/827535048982265866"><img src="./assets/links/discord.svg" alt="Discord" height="28"></a> <a href="https://leetcode.com/itsjayeshk"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a> <a href="https://www.codechef.com/users/each_bowl_99"><img src="./assets/links/codechef.svg" alt="CodeChef" height="28"></a> <a href="https://codeforces.com/profile/jayeshk229"><img src="./assets/links/codeforces.svg" alt="Codeforces" height="28"></a></p>
 
-**In focus.** I work on the boring, load-bearing parts of software — storage, build systems, and the protocols in between. Lately that means **tidewater**, a time-series store that runs on hardware most databases would refuse to boot on.
+<p align="center"><b>Support my work</b><br><a href="https://github.com/sponsors/itsjayeshk"><img src="./assets/links/githubsponsors.svg" alt="GitHub Sponsors" height="28"></a></p>
+
+**In focus.** Computer Science undergraduate at VIT Pune, focused on Backend Engineering, AI/GenAI, and Systems Development.
+
+Building practical software, exploring intelligent systems, and solving problems through code. Interested in DSA, competitive programming, system design, and scalable architecture.
+
+Currently learning, experimenting, and building products from the ground up.
 
 **Currently hyperfocused on:** Writing a columnar compaction scheduler and a long post about why it was harder than expected.
 
@@ -48,6 +54,6 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+  <img alt="A film slate snaps shut: that's a wrap. Will definitely build something Still learning,being delusional" src="./assets/adhd-end-light.svg" width="100%">
 </picture>
 </p>
