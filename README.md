@@ -1,388 +1,83 @@
-<div align="center">
-
-# 👋 Hey, I'm Jayesh Khandelwal
-
-### `Computer Science Student` · `Software Developer` · `AI/ML` · `Problem Solver` · `Agentic AI` · `Generative AI`
-
-<img src="https://komarev.com/ghpvc/?username=itsjayeshk&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
-
-<br/>
-
-<a href="https://github.com/itsjayeshk">
-  <img src="https://img.shields.io/github/followers/itsjayeshk?label=Followers&style=for-the-badge&logo=github" />
-</a>
-<a href="https://github.com/itsjayeshk?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://leetcode.com/itsjayeshk">
-  <img src="https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode" />
-</a>
-
-</div>
-
----
-
-<img align="right" alt="Coding" width="380" src="https://github.com/itsjayeshk/itsjayeshk/blob/main/coding.gif"/>
-
-## 🧑‍💻 About Me
-
-I'm **Jayesh**, a Computer Science student at **VIT Pune**, passionate about understanding how software works under the hood and building systems that solve real problems.
-
-Currently exploring the intersection of:
-
-* ⚙️ **Software Engineering & Systems**
-* 🧠 **Artificial Intelligence & RAG**
-* 🤖 **Agentic AI**
-* 📊 **Data Structures & Algorithms**
-* 🗄️ **Databases & Distributed Systems**
-* 🎮 **Game Development & Computer Graphics**
-
-I enjoy moving from **"How does this work?" → "How can I build it?"**
-
-> **Learn deeply. Build consistently. Break things. Understand why. Repeat.**
-
-<br clear="right"/>
-
----
-
-# 🚀 What I'm Currently Doing
-
-```text
-🎓 2nd Year Computer Science @ VIT Pune
-
-🧠 Strengthening
-   ├── Data Structures & Algorithms
-   ├── Object-Oriented Programming
-   ├── DBMS
-   ├── Computer Science Fundamentals
-   └── Software Engineering
-
-🤖 Building with
-   ├── RAG
-   ├── LLMs
-   ├── Gemini
-   ├── Qdrant
-   └── LangChain
-
-⚙️ Exploring
-   ├── Distributed Systems
-   ├── System Design
-   ├── Backend Engineering
-   └── AI Engineering
-
-🎮 Building
-   ├── C++ projects
-   ├── SFML applications
-   └── Unity games
-```
-
----
-
-# 🧠 Tech Stack
-
-### 💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,python,js,html,sql" />
-</p>
-
-### 🤖 AI / Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-**Currently working with:**
-
-`RAG` · `LLMs` · `Embeddings` · `Vector Databases` · `LangChain` · `Gemini` · `Qdrant`
-
-### ⚙️ Development & Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,cmake,linux" />
-</p>
-
-### 🎮 Game Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=unity,cpp" />
-</p>
-
-`Unity` · `C++` · `SFML` · `3D Development` · `Game Physics`
-
----
-
-# 🧩 Featured Projects
-
-## 🤖 ChaiDocs — RAG Application
-
-> A Retrieval-Augmented Generation application designed to interact with documents using semantic search and LLM-powered responses.
-
-**Stack**
-
-`Python` `LangChain` `Gemini` `Qdrant` `Embeddings` `RAG`
-
-### What I worked with
-
-* 📄 Document ingestion & processing
-* 🧩 Text chunking
-* 🧠 Semantic embeddings
-* 🔎 Vector similarity search
-* 🗄️ Qdrant vector database
-* 🤖 LLM-powered question answering
-* 🔗 Retrieval-Augmented Generation pipeline
-
-🔗 **Repository:**
-https://github.com/itsjayeshk
-
----
-
-## ⚙️ 2D Physics Sandbox
-
-> An Object-Oriented C++ physics playground built to explore real-time simulation and OOP architecture.
-
-**Stack**
-
-`C++` `SFML` `CMake`
-
-### Concepts implemented
-
-* Abstraction
-* Encapsulation
-* Inheritance
-* Polymorphism
-* Composition
-* Operator Overloading
-* Collision Detection
-* Gravity Simulation
-* Bouncing / Physics
-* Real-time Rendering
-
-The project was designed around **OOP principles rather than simply producing a visual demo**.
-
----
-
-## 🗄️ Distributed Database Sharding Engine
-
-> A systems-oriented project exploring how applications can interact with multiple database nodes through a middleware routing layer.
-
-### Core ideas
-
-```text
-                    ┌─────────────────┐
-                    │   Application   │
-                    └────────┬────────┘
-                             │
-                             ▼
-                    ┌─────────────────┐
-                    │  Sharding Layer │
-                    └────────┬────────┘
-                             │
-                ┌────────────┼────────────┐
-                ▼            ▼            ▼
-           ┌────────┐   ┌────────┐   ┌────────┐
-           │ Node 1 │   │ Node 2 │   │ Node 3 │
-           └────────┘   └────────┘   └────────┘
-```
-
-### Exploring
-
-`Shard Keys` · `Routing` · `Hashing` · `Replication` · `Distributed Data`
-
----
-
-## 🎮 Unity Game Development
-
-### 🚀 Space Shooter
-
-2D top-down space shooter developed using Unity.
-
-`Unity` · `C#` · `2D Physics` · `Game Mechanics`
-
-### 🪖 Tanks Game
-
-3D tank-based game exploring:
-
-`Unity` · `3D Physics` · `Gameplay Programming` · `Game Mechanics`
-
----
-
-# 📚 Computer Science Journey
-
-```text
-                    COMPUTER SCIENCE
-                           │
-        ┌──────────────────┼──────────────────┐
-        │                  │                  │
-        ▼                  ▼                  ▼
-      CORE              SOFTWARE             AI
-        │                  │                  │
-   ┌────┼────┐       ┌─────┼─────┐       ┌────┼────┐
-   │    │    │       │     │     │       │    │    │
-  DSA  OOP  DBMS    C++  Backend System  RAG  LLM  Agents
-                         Design
-```
-
-### Currently strengthening
-
-* 🧮 Data Structures & Algorithms
-* 🧱 Object-Oriented Programming
-* 🗃️ Database Management Systems
-* 🖥️ Operating Systems
-* 🌐 Computer Networks
-* ⚙️ System Design
-* 🤖 AI Engineering
-
----
-
-# 🧮 Problem Solving
-
-I regularly practice Data Structures & Algorithms to improve:
-
-* Algorithmic thinking
-* Complexity analysis
-* Problem decomposition
-* C++ programming
-* Competitive programming fundamentals
-
-### Platforms
-
-<p>
-<a href="https://leetcode.com/itsjayeshk">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://auth.geeksforgeeks.org/user/jayeshkwoa32">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-</p>
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=itsjayeshk&show_icons=true&hide_border=true&count_private=true&include_all_commits=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsjayeshk&layout=compact&hide_border=true"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=itsjayeshk&hide_border=true" />
-
-</div>
-
----
-
-# 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/itsjayeshk/itsjayeshk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
-# 🏗️ My Development Philosophy
-
-```cpp
-while (alive)
-{
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,45:1E3A8A,100:7C3AED&text=JAYESH%20KHANDELWAL&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=BACKEND%20%E2%80%A2%20AI%20SYSTEMS%20%E2%80%A2%20FULL-STACK&descAlignY=60&descSize=17&animation=fadeIn" alt="Jayesh Khandelwal header" width="100%" /> <a href="https://github.com/itsjayeshk"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=I+build+products+end+to+end%2C+database+to+deploy;C%2B%2B+%7C+Python+%7C+TypeScript;Backend+systems+%C3%97+GenAI+applications;498+LeetCode+problems+and+counting" alt="Typing intro" /> </a> <br />
+
+Portfolio LinkedIn Email Resume
+
+<img src="https://komarev.com/ghpvc/?username=itsjayeshk&label=Profile%20Views&color=7C3AED&style=flat-square" alt="Profile views" /> <img src="https://img.shields.io/github/followers/itsjayeshk?label=Followers&style=flat-square&color=1E3A8A&logo=github" alt="Followers" /> </div> <br />
+⚡ About
+ts
+const jayesh = {
+  role:      "CS undergraduate @ VIT Pune (B.Tech, 2025 – 2029)",
+  focus:     ["Backend systems", "GenAI / RAG", "Full-stack products"],
+  strongIn:  ["C++", "Python", "TypeScript"],
+  cgpa:      "8.6 / 10",
+  base:      "Pune, India",
+  motto:     "Learn deeply. Build consistently. Break things. Understand why.",
+};
+
+I like moving from "how does this work?" to "how can I build it?". ContestX and Smart Pantry were designed, built and deployed independently, and I'm now digging into distributed systems, system design and AI engineering.
+
+<br />
+🚀 Featured Projects
+<table> <tr> <td width="50%" valign="top"> <h3>🏁 <a href="https://github.com/itsjayeshk/ContestX">ContestX</a></h3> <p><b>One calendar for every programming contest.</b></p> <p>Aggregates upcoming contests from LeetCode, Codeforces and CodeChef. Background workers keep providers in sync, with bookmarks, preferences, scheduled reminders, and in-app plus browser push notifications.</p> <p> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" /> </p> <p><a href="https://contestx-web.onrender.com/">Live demo</a> · <a href="https://jayeshkdev.onrender.com/projects/contestx">Case study</a> · <a href="https://github.com/itsjayeshk/ContestX">Code</a></p> </td> <td width="50%" valign="top"> <h3>🥫 <a href="https://github.com/itsjayeshk/smart-pantry">Smart Pantry</a></h3> <p><b>AI-assisted pantry management.</b></p> <p>Inventory tracking, expiry monitoring, recipe recommendations with AI-generated recipes, grocery lists, meal planning and food-waste analytics in one dashboard.</p> <p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" /> </p> <p><a href="https://smart-pantry-hcrj.onrender.com/">Live demo</a> · <a href="https://jayeshkdev.onrender.com/projects/smart-pantry">Case study</a> · <a href="https://github.com/itsjayeshk/smart-pantry">Code</a></p> </td> </tr> <tr> <td width="50%" valign="top"> <h3>🗄️ ShardX</h3> <p><b>Database sharding simulation.</b></p> <p>A middleware routing layer that explores shard keys, hashing, data distribution and routing strategies across multiple database nodes.</p> <pre>App ──▶ Sharding Layer ──┬──▶ Node 1 ├──▶ Node 2 └──▶ Node 3</pre> <p><a href="https://jayeshkdev.onrender.com/blog/understanding-database-sharding-with-shardx">Read the write-up</a></p> </td> <td width="50%" valign="top"> <h3>🧭 <a href="https://github.com/itsjayeshk/GraphTheoryVisualiser">Graph Theory Visualiser</a></h3> <p><b>See the algorithm think.</b></p> <p>An interactive visualizer for traversal, connectivity and shortest-path algorithms.</p> <p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> </p> <p><a href="https://jayeshkdev.onrender.com/blog/visualizing-graph-algorithms">Read the write-up</a> · <a href="https://github.com/itsjayeshk/GraphTheoryVisualiser">Code</a></p> </td> </tr> <tr> <td width="50%" valign="top"> <h3>⚙️ <a href="https://github.com/itsjayeshk/2DPhysicsSandbox">2D Physics Sandbox</a></h3> <p><b>OOP-first physics playground.</b></p> <p>Real-time collisions, gravity and bouncing in C++ with SFML, structured around abstraction, inheritance, polymorphism and operator overloading rather than a one-off demo.</p> <p> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/SFML-8CC445?style=flat-square&logoColor=white" /> <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" /> </p> </td> <td width="50%" valign="top"> <h3>💬 <a href="https://github.com/itsjayeshk/PiperChat01">PiperChat01</a> <sub>(fork)</sub></h3> <p><b>Discord-style real-time chat.</b></p> <p>DMs, servers and channels, presence and email OTP auth on a Vite + Tailwind front end with an Express, MongoDB and Socket.IO backend.</p> <p> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> </p> </td> </tr> </table> <div align="center">
+
+→ See all projects on my portfolio
+
+</div> <br />
+🧰 Tech Stack
+<div align="center"> <img src="https://skillicons.dev/icons?i=cpp,c,py,ts,js,cs,html,css,react,nextjs,nodejs,express,flask,tailwind&theme=dark&perline=14" alt="Languages and frameworks" /> <br /> <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,docker,linux,git,github,cmake,vscode,unity&theme=dark&perline=11" alt="Data and tools" />
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/GenAI-RAG%20%C2%B7%20Embeddings%20%C2%B7%20Vector%20DBs%20%C2%B7%20LangChain%20%C2%B7%20Gemini%20%C2%B7%20Qdrant-7C3AED?style=for-the-badge" alt="GenAI stack" /> </div> <br />
+🔭 Currently Exploring
+	Focus
+🧠	Generative AI: RAG pipelines, embeddings, vector databases and AI agents
+🏗️	System design: distributed systems, caching, scalability, databases and message queues
+⚔️	Competitive programming: C++ on LeetCode and Codeforces
+🎮	XR and game dev: Unity, plus C++ and SFML
+🇩🇪	German: working through A2
+<br />
+🏅 Experience & Leadership
+When	Role	Where
+Sep 2026 – present	Competitive Programming Head	AWS Student Builder Group
+Oct 2025 – present	Secretary, XR Domain	SIG Reality Spectra, VIT Pune
+May – Jul 2026	Contributor & Ambassador	GirlScript Summer of Code 2026
+Nov 2025 – Jun 2026	DSA Volunteer	GedIT Coding Club, VIT Pune
+<br />
+📊 Stats
+<div align="center"> <img src="https://img.shields.io/badge/LeetCode-498%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode solved" /> <img src="https://img.shields.io/badge/Contest%20Rating-1706-1E3A8A?style=for-the-badge&logo=leetcode&logoColor=white" alt="Contest rating" /> <img src="https://img.shields.io/badge/CGPA-8.6%20%2F%2010-7C3AED?style=for-the-badge" alt="CGPA" />
+
+<br /><br />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=itsjayeshk&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight" alt="GitHub stats" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsjayeshk&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" /> <br /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsjayeshk&hide_border=true&theme=tokyonight" alt="Streak stats" />
+
+<br /><br />
+
+<img src="https://raw.githubusercontent.com/itsjayeshk/itsjayeshk/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%" /> </div> <br />
+🧬 How I Work
+cpp
+while (alive) {
     learn();
     build();
-    break_something();
+    breakSomething();
     debug();
     understand();
     improve();
 }
-```
 
-I don't want to just **use** technologies.
+I don't want to just use technologies. I want to understand the ideas behind them well enough to build them from the ground up.
 
-I want to understand the ideas behind them and eventually build systems from the ground up.
+<br />
+🤝 Let's Connect
 
----
-
-# 🎯 Long-Term Direction
-
-```text
-                 CURRENT
-                    │
-                    ▼
-          Strong CS Fundamentals
-                    │
-                    ▼
-            DSA + Problem Solving
-                    │
-                    ▼
-         Software Engineering
-                    │
-          ┌─────────┴─────────┐
-          ▼                   ▼
-     System Design         AI Engineering
-          │                   │
-          └─────────┬─────────┘
-                    ▼
-          Distributed Systems
-                    │
-                    ▼
-        High-Impact Engineering
-```
-
-### Goals
-
-* 🚀 Become a strong Software Engineer
-* 🧠 Build deep Computer Science fundamentals
-* 🤖 Become proficient in AI Engineering
-* ⚙️ Learn Distributed Systems & System Design
-* 🌍 Gain international software engineering experience
-* 🛠️ Build technically challenging projects
-* 📈 Continuously improve through real-world development
-
----
-
-# 🤝 Let's Connect
-
-I'm always interested in:
-
-**Open Source · AI · Software Engineering · Systems · DSA · Research · Interesting Projects · Internships**
-
-<p align="center">
-
-<a href="https://linkedin.com/in/jayesh-khandelwal-aa820b369">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:[jayeshkwal2209@gmail.com](mailto:jayeshkwal2209@gmail.com)">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/itsjayeshk">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/itsjayeshk">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://instagram.com/jayeshhh_k">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-</p>
-
----
+Open to internships, open source, backend and AI projects, and good engineering conversations.
 
 <div align="center">
 
-### ⭐ If you find something interesting here, feel free to explore my repositories.
+Portfolio LinkedIn LeetCode Codeforces CodeChef Instagram Email
 
-**"The best way to predict the future is to create it."**
+<br />
 
-</div>
+<sub>💬 Curious about my work? Ask <b><a href="https://jayeshkdev.onrender.com/ask">KERNEL</a></b>, the assistant on my portfolio.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:7C3AED,55:1E3A8A,100:0F172A" alt="Footer wave" /> </div>
