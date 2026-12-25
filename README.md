@@ -41,8 +41,6 @@ Currently learning, experimenting, and building products from the ground up.
 
 #### Flight log
 
-- `MSN-01` **[PiperChat01](https://github.com/itsjayeshk/PiperChat01)** · A Discord-style real-time chat app with DMs, servers/channels, presence, and email OTP auth built with Vite + Tailwind and an Express + MongoDB + Socket.IO backend.  
-  <sub>JavaScript</sub>
 - `MSN-02` **[animal-akinator](https://github.com/itsjayeshk/animal-akinator)** · Animal Akinator is a guessing game inspired by Akinator that predicts the animal a user is thinking of by asking a series of questions. Built to strengthen logical decision-making, problem-solving, and interactive application development skills.  
   <sub>Python</sub>
 - `MSN-03` **[smart-pantry](https://github.com/itsjayeshk/smart-pantry)** · Smart Pantry – An AI-powered pantry management system that helps users track inventory, monitor expiry dates, manage groceries, reduce food waste, and gain insights through an intuitive dashboard.  
