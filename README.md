@@ -1,55 +1,75 @@
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Jayesh Khandelwal: Systems engineer. I build storage engines and the tools around them. Cinematic title card: a black hole whose accretion disk is drawn from 660 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
+    <img src="./assets/singularity-hero-light.svg" alt="Jayesh Khandelwal · Systems engineer. I build storage engines and the tools around them. Each particle in the black hole’s disk represents one day of GitHub activity." width="100%">
+  </picture>
 </p>
 
-<p align="center"><b>Jayesh Khandelwal</b> · Systems engineer. I build storage engines and the tools around them.</p>
-<p align="center"><a href="https://jayeshdev.onrender.com/"><img src="./assets/links/website.svg" alt="jayeshdev.onrender.com" height="28"></a> <a href="mailto:jayeshkwal2209@gmail.com"><img src="./assets/links/email.svg" alt="jayeshkwal2209@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/jayesh-khandelwal-vit"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.instagram.com/jayeshhh_k"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://discord.com/users/827535048982265866"><img src="./assets/links/discord.svg" alt="Discord" height="28"></a> <a href="https://leetcode.com/itsjayeshk"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a> <a href="https://www.codechef.com/users/each_bowl_99"><img src="./assets/links/codechef.svg" alt="CodeChef" height="28"></a> <a href="https://codeforces.com/profile/jayeshk229"><img src="./assets/links/codeforces.svg" alt="Codeforces" height="28"></a></p>
-<p align="center"><b>Support my work</b><br><a href="https://github.com/sponsors/itsjayeshk"><img src="./assets/links/githubsponsors.svg" alt="GitHub Sponsors" height="28"></a></p>
+<p align="center">
+  <a href="https://jayeshdev.onrender.com/"><img src="./assets/links/website.svg" alt="Portfolio" height="28"></a>
+  <a href="mailto:jayeshkwal2209@gmail.com"><img src="./assets/links/email.svg" alt="Email Jayesh" height="28"></a>
+  <a href="https://www.linkedin.com/in/jayesh-khandelwal-vit"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a>
+  <a href="https://www.instagram.com/jayeshhh_k"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a>
+  <a href="https://discord.com/users/827535048982265866"><img src="./assets/links/discord.svg" alt="Discord" height="28"></a>
+  <a href="https://leetcode.com/itsjayeshk"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a>
+  <a href="https://www.codechef.com/users/each_bowl_99"><img src="./assets/links/codechef.svg" alt="CodeChef" height="28"></a>
+  <a href="https://codeforces.com/profile/jayeshk229"><img src="./assets/links/codeforces.svg" alt="Codeforces" height="28"></a>
+</p>
 
-> **Mission brief.** Computer Science undergraduate at VIT Pune, focused on Backend Engineering, AI/GenAI, and Systems Development.
+## Mission brief
 
-Building practical software, exploring intelligent systems, and solving problems through code. Interested in DSA, competitive programming, system design, and scalable architecture.
+I’m **Jayesh Khandelwal**, a Computer Science undergraduate at VIT Pune. I build backend systems and tools for competitive programmers. I also experiment with generative AI, algorithms and system design.
 
-Currently learning, experimenting, and building products from the ground up.
->
-> **Current objective.** Writing a columnar compaction scheduler and a long post about why it was harder than expected.
+Right now I’m writing a columnar compaction scheduler and a post about why it was harder to build than I expected.
 
-#### Telemetry
+## Featured mission · [ContestX](https://github.com/itsjayeshk/ContestX)
+
+I built ContestX to answer two questions before a round. When does it start in my time zone? Does it overlap with another contest?
+
+ContestX tracks programming contests across seven platforms and syncs bookmarks and reminders between the web and Android apps.
+
+[Open ContestX](https://contestx.onrender.com/) · [Browse beginner issues](https://github.com/itsjayeshk/ContestX/contribute) · [Read the contributor guide](https://github.com/itsjayeshk/ContestX/blob/main/CONTRIBUTING.md)
+
+[![RepoRanker](https://reporanker.com/badge/itsjayeshk/ContestX)](https://reporanker.com/repos/itsjayeshk/ContestX?utm_source=github&utm_medium=badge&utm_campaign=readme)
+[![MIT license](https://img.shields.io/github/license/itsjayeshk/ContestX)](https://github.com/itsjayeshk/ContestX/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/itsjayeshk/ContestX)](https://github.com/itsjayeshk/ContestX/stargazers)
+[![Contributors](https://img.shields.io/github/contributors/itsjayeshk/ContestX)](https://github.com/itsjayeshk/ContestX/graphs/contributors)
+
+**First pull request?** Pick an open issue that interests you and leave a comment with your approach. If you’re unsure where to start, ask in the issue.
+
+## Flight log
+
+- **[Smart Pantry](https://github.com/itsjayeshk/smart-pantry)** · Python · An AI-assisted grocery dashboard that tracks pantry inventory and flags food approaching its expiry date.
+- **[Animal Akinator](https://github.com/itsjayeshk/animal-akinator)** · Python · A guessing game that narrows down the animal you’re thinking of with each answer.
+
+## Telemetry
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 660 contributions in the last 12 months, 152 active days, longest streak 11 days, 2 stars, 9 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
+    <img src="./assets/singularity-telemetry-light.svg" alt="GitHub activity snapshot · 660 contributions across 152 active days, with an 11-day longest streak. Charts show monthly activity and language use." width="100%">
+  </picture>
 </p>
 
 <details>
-<summary><sub>Reading the instruments</sub></summary>
+<summary>Reading the instruments</summary>
 
-- **Accretion disk:** one particle per day of the last year; brighter and closer to the hole means a busier day. Inner rings orbit faster, as they would around a real black hole.
-- **Orbit:** contributions per month, plotted as a closed trajectory; the beacon marks the busiest month.
-- **Spectral composition:** language share by bytes across public repositories.
-- **Light theme:** rendered as a photographic negative, the way astronomical survey plates were printed.
+- **Accretion disk** · Each particle represents a day. Busier days glow brighter and orbit closer to the centre.
+- **Orbit** · The path traces monthly contributions. The beacon marks the busiest month.
+- **Spectral composition** · Each language’s share is measured in bytes across public repositories.
+- **Light theme** · The artwork switches to a photographic negative inspired by astronomical survey plates.
 
-<sub>Artwork: original animated SVG, generated by README Templates · template: Singularity. Motion stops if your system asks for reduced motion.</sub>
+<sub>Animated SVG artwork generated by README Templates using Singularity. Motion stops when reduced motion is enabled.</sub>
 
 </details>
 
-#### Flight log
-
-- `MSN-02` **[animal-akinator](https://github.com/itsjayeshk/animal-akinator)** · Animal Akinator is a guessing game inspired by Akinator that predicts the animal a user is thinking of by asking a series of questions. Built to strengthen logical decision-making, problem-solving, and interactive application development skills.  
-  <sub>Python</sub>
-- `MSN-03` **[smart-pantry](https://github.com/itsjayeshk/smart-pantry)** · Smart Pantry – An AI-powered pantry management system that helps users track inventory, monitor expiry dates, manage groceries, reduce food waste, and gain insights through an intuitive dashboard.  
-  <sub>Python</sub>
-- `MSN-04` **[ContestX](https://github.com/itsjayeshk/ContestX)** · https://contestx-web.onrender.com/  
-  <sub>TypeScript · ★ 1</sub>
+<p align="center">
+  <a href="https://github.com/sponsors/itsjayeshk"><img src="./assets/links/githubsponsors.svg" alt="Support my work on GitHub Sponsors" height="28"></a>
+</p>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
-  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
+    <img src="./assets/singularity-end-light.svg" alt="End of transmission. See you on the other side." width="100%">
+  </picture>
 </p>
