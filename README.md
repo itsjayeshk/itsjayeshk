@@ -14,6 +14,7 @@
   <a href="https://leetcode.com/itsjayeshk"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a>
   <a href="https://www.codechef.com/users/each_bowl_99"><img src="./assets/links/codechef.svg" alt="CodeChef" height="28"></a>
   <a href="https://codeforces.com/profile/jayeshk229"><img src="./assets/links/codeforces.svg" alt="Codeforces" height="28"></a>
+  <a href="https://github.com/sponsors/itsjayeshk"><img src="./assets/links/githubsponsors.svg" alt="Support my work on GitHub Sponsors" height="28"></a>
 </p>
 
 ## Mission brief
