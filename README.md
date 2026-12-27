@@ -7,7 +7,7 @@
 
 <p align="center"><b>Jayesh Khandelwal</b> · Systems engineer. I build storage engines and the tools around them.</p>
 <p align="center"><a href="https://jayeshdev.onrender.com/"><img src="./assets/links/website.svg" alt="jayeshdev.onrender.com" height="28"></a> <a href="mailto:jayeshkwal2209@gmail.com"><img src="./assets/links/email.svg" alt="jayeshkwal2209@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/jayesh-khandelwal-vit"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.instagram.com/jayeshhh_k"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://discord.com/users/827535048982265866"><img src="./assets/links/discord.svg" alt="Discord" height="28"></a> <a href="https://leetcode.com/itsjayeshk"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a> <a href="https://www.codechef.com/users/each_bowl_99"><img src="./assets/links/codechef.svg" alt="CodeChef" height="28"></a> <a href="https://codeforces.com/profile/jayeshk229"><img src="./assets/links/codeforces.svg" alt="Codeforces" height="28"></a></p>
-
+[![RepoRanker](https://reporanker.com/badge/itsjayeshk/ContestX)](https://reporanker.com/repos/itsjayeshk/ContestX?utm_source=github&utm_medium=badge&utm_campaign=readme)
 <p align="center"><b>Support my work</b><br><a href="https://github.com/sponsors/itsjayeshk"><img src="./assets/links/githubsponsors.svg" alt="GitHub Sponsors" height="28"></a></p>
 
 > **Mission brief.** Computer Science undergraduate at VIT Pune, focused on Backend Engineering, AI/GenAI, and Systems Development.
