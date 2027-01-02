@@ -16,7 +16,7 @@
   <a href="https://codeforces.com/profile/jayeshk229"><img src="./assets/links/codeforces.svg" alt="Codeforces" height="28"></a>
   <a href="https://github.com/sponsors/itsjayeshk"><img src="./assets/links/githubsponsors.svg" alt="Support my work on GitHub Sponsors" height="28"></a>
 </p>
-![Profile views](https://komarev.com)
+![Profile Views](https://komarev.com/ghpvc/?username=itsjayeshk&label=Profile%20Views&color=6366f1&style=flat-square)
 
 ## Mission brief
 
